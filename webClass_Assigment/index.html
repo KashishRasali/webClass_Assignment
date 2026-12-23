@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+
+        <h2>My Website</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#" id="loginBtn">Login</a></li>
+        </ul>
+
+    </nav>
+
+
+    <!-- Home Section: Four Quadrants -->
+    <section id="home" class="container">
+
+        <div class="quadrant" id="q1"></div>
+
+        <div class="quadrant" id="q2"></div>
+
+        <div class="quadrant" id="q3"></div>
+
+        <div class="quadrant" id="q4"></div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: example@gmail.com</p>
+
+    </section>
+
+
+    <!-- Login Popup -->
+    <div id="loginPopup" class="popup">
+
+        <div class="popup-content">
+
+            <span class="closeBtn" id="closeBtn">&times;</span>
+
+            <h2>Login Form</h2>
+
+            <form id="loginForm">
+
+                <label>Username</label>
+
+                <input type="text"
+                       id="username"
+                       placeholder="Enter username"
+                       required>
+
+                <label>Password</label>
+
+                <input type="password"
+                       id="password"
+                       placeholder="Enter password"
+                       required>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
