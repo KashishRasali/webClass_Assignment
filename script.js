@@ -90,7 +90,7 @@ const colors = [
     "red",
     "blue",
     "green",
-    "purple"
+    "yellow"
 
 ];
 
